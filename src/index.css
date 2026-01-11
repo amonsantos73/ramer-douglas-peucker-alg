@@ -1,6 +1,3 @@
-@import './css/skeleton.css';
-@import './css/normalize.css';
 @import "leaflet/dist/leaflet.css";
-* {
-    box-sizing: border-box;
-}
+@import "./css/chota/dist/chota.css";
+@import "./App.css";
